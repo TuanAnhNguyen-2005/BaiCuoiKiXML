@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="LichLamViec" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="LichLamViec">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaNhanVien" type="xs:string" minOccurs="0" />
+                <xs:element name="NgayLamViec" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="GioBatDau" type="xs:duration" minOccurs="0" />
+                <xs:element name="GioKetThuc" type="xs:duration" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <LichLamViec>
+    <MaNhanVien>NV002</MaNhanVien>
+    <NgayLamViec>2024-12-03T00:00:00+07:00</NgayLamViec>
+    <GioBatDau>PT10H</GioBatDau>
+    <GioKetThuc>PT18H</GioKetThuc>
+  </LichLamViec>
+  <LichLamViec>
+    <MaNhanVien>NV003</MaNhanVien>
+    <NgayLamViec>2024-12-02T00:00:00+07:00</NgayLamViec>
+    <GioBatDau>PT9H0M</GioBatDau>
+    <GioKetThuc>PT17H0M</GioKetThuc>
+  </LichLamViec>
+  <LichLamViec>
+    <MaNhanVien>NV001</MaNhanVien>
+    <NgayLamViec>2024-12-16T00:00:00+07:00</NgayLamViec>
+    <GioBatDau>PT10H0M</GioBatDau>
+    <GioKetThuc>PT19H0M</GioKetThuc>
+  </LichLamViec>
+  <LichLamViec>
+    <MaNhanVien>NV005</MaNhanVien>
+    <NgayLamViec>2024-12-03T00:00:00+07:00</NgayLamViec>
+    <GioBatDau>PT10H0M</GioBatDau>
+    <GioKetThuc>PT18H0M</GioKetThuc>
+  </LichLamViec>
+</NewDataSet>

@@ -1,0 +1,52 @@
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.exe.config
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.exe
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.pdb
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_Dangnhap.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_Lichlamviec.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLBan.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLSanpham.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLTaiKhoan.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QuanLy.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_ThongKe.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.exe
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.pdb
+C:\Users\ADMIN\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.exe.config
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.AssemblyReference.cache
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_Dangnhap.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_Lichlamviec.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLBan.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLSanpham.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLTaiKhoan.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QuanLy.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_ThongKe.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Properties.Resources.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.GenerateResource.cache
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.CoreCompileInputs.cache
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.exe.config
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.exe
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.pdb
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLNhanVien.resources
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.exe
+C:\Users\CUATUI\Downloads\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.pdb
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.exe.config
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.exe
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\bin\Debug\QuanLyBanXeMay.pdb
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.exe.config
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_Dangnhap.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_Lichlamviec.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLBan.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLSanpham.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLTaiKhoan.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QLNhanVien.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_QuanLy.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Form_ThongKe.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.Properties.Resources.resources
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.GenerateResource.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.exe
+C:\Users\ADMIN\Documents\Zalo Received Files\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\QuanLyBanXeMay\obj\Debug\QuanLyBanXeMay.pdb

@@ -1,0 +1,203 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Xml.Linq;
+using System.Diagnostics;
+using System.Windows.Forms;
+using System.IO;
+using System.Data.SqlClient;
+using System.Xml;
+using System.Xml.Xsl;
+namespace QuanLyBanXeMay
+{
+    public partial class Form_QLTaiKhoan : Form
+    {
+        // Chuỗi kết nối tới cơ sở dữ liệu SQL Server
+        // Dùng cùng thông tin với App.config
+        private string connectionString = "Data Source=DESKTOP-HRB1243;Initial Catalog=QuanLyBanXeMay;Persist Security Info=True;User ID=sa;Password=12345;TrustServerCertificate=True";
+
+        public Form_QLTaiKhoan()
+        {
+            InitializeComponent();
+        }
+        private void dgvtaikhoan_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            // Kiểm tra nếu click vào một hàng hợp lệ
+            if (e.RowIndex >= 0)
+            {
+                // Lấy dữ liệu từ dòng được chọn trong DataGridView
+                DataGridViewRow row = dgvtaikhoan.Rows[e.RowIndex];
+
+                // 1. TextBox: Tên đăng nhập
+                txtendangnhap.Text = row.Cells["TenDangNhap"].Value?.ToString();
+
+                // 2. TextBox: Mật khẩu
+                txtmatkhau.Text = row.Cells["MatKhau"].Value?.ToString();
+
+                // 3. ComboBox: Mã vai trò
+                if (row.Cells["MaVaiTro"].Value != null)
+                {
+                    string maVaiTro = row.Cells["MaVaiTro"].Value.ToString();
+
+                    // Kiểm tra và chọn Mã Vai Trò trong ComboBox
+                    if (cmbvaitro.Items.Contains(maVaiTro))
+                    {
+                        cmbvaitro.SelectedItem = maVaiTro; // Chọn giá trị trong ComboBox
+                    }
+                    else
+                    {
+                        cmbvaitro.SelectedIndex = -1; // Nếu không có, để ComboBox trống
+                    }
+                }
+            }
+        }
+
+        private void LoadVaiTroComboBox()
+        {
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = "SELECT MaVaiTro FROM VaiTro"; // Bảng lưu danh sách vai trò
+                    SqlCommand cmd = new SqlCommand(sql, conn);
+
+                    SqlDataReader reader = cmd.ExecuteReader();
+                    List<string> vaiTroList = new List<string>();
+
+                    while (reader.Read())
+                    {
+                        vaiTroList.Add(reader["MaVaiTro"].ToString());
+                    }
+
+                   cmbvaitro.DataSource = vaiTroList; // Đổ danh sách vào ComboBox
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Lỗi khi tải dữ liệu vào ComboBox: {ex.Message}");
+                }
+            }
+        }
+
+
+        private void Form_QLTaiKhoan_Load(object sender, EventArgs e)
+        {
+            LoadVaiTroComboBox();
+            string fileXML = Application.StartupPath + "\\TaiKhoan.xml";
+            TaoXML taoXML = new TaoXML();
+
+            if (File.Exists(fileXML))
+            {
+                // Đọc dữ liệu từ file XML
+                DataTable dt = taoXML.loadDataGridView(fileXML);
+                dgvtaikhoan.DataSource = dt;
+            }
+            else
+            {
+                // Nếu chưa tồn tại, tạo file từ SQL
+                string sql = "SELECT * FROM TaiKhoan";
+                taoXML.taoXML(sql, "TaiKhoan", fileXML);
+
+                DataTable dt = taoXML.loadDataGridView(fileXML);
+                dgvtaikhoan.DataSource = dt;
+            }
+
+
+            // Đăng ký sự kiện CellClick để xử lý khi người dùng click vào một hàng
+            dgvtaikhoan.CellClick += dgvtaikhoan_CellClick;
+        }
+
+        private void btnthem_Click(object sender, EventArgs e)
+        {
+
+
+            try
+            {
+                // Khởi tạo đối tượng TaoXML
+                TaoXML taoXML = new TaoXML();
+
+                // 1. Sinh mã tài khoản tự động
+                string maTaiKhoan = taoXML.txtMa("TK", "TaiKhoan.xml", "MaTaiKhoan"); // Giả sử "TaiKhoan.xml" là file XML của bạn
+
+                // 2. Lấy thông tin từ các điều khiển (TextBox, ComboBox)
+                string tenDangNhap = txtendangnhap.Text.Trim();
+                string matKhau = txtmatkhau.Text.Trim();
+                string maVaiTro = cmbvaitro.SelectedItem.ToString(); // Lấy mã vai trò từ ComboBox
+
+                // 3. Tạo XML cho bản ghi mới (chỉ cần thêm vào XML)
+                string xml = $"<TaiKhoan><MaTaiKhoan>{maTaiKhoan}</MaTaiKhoan><TenDangNhap>{tenDangNhap}</TenDangNhap><MatKhau>{matKhau}</MatKhau><MaVaiTro>{maVaiTro}</MaVaiTro></TaiKhoan>";
+                taoXML.Them("TaiKhoan.xml", xml);  // Thêm vào XML
+
+                // 4. Thêm vào cơ sở dữ liệu (bằng phương thức Them_Database)
+                string fileXML = "TaiKhoan.xml";  // Đường dẫn đến file XML
+                taoXML.Them_Database("TaiKhoan", fileXML);  // Thêm vào CSDL từ file XML
+
+                // 5. Xóa các trường nhập liệu sau khi thêm thành công (trường hợp muốn reset form)
+                txtendangnhap.Clear();
+                txtmatkhau.Clear();
+                cmbvaitro.SelectedIndex = -1;
+
+                MessageBox.Show("Thêm tài khoản thành công!");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Lỗi khi thêm tài khoản: " + ex.Message);
+            }
+        }
+
+
+        // Phương thức chuyendoi() để xuất danh sách tài khoản ra HTML
+        private void chuyendoi()
+        {
+            try
+            {
+                string pathXML = "TaiKhoan.xml";  // Đường dẫn tới file XML chứa danh sách tài khoản
+                string pathXSLT = "TaiKhoan.xslt"; // Đường dẫn tới file XSLT
+                string pathHTML = "TaiKhoan.html"; // Đường dẫn để lưu file HTML
+
+                // Tạo đối tượng XslCompiledTransform
+                XslCompiledTransform xslt = new XslCompiledTransform();
+
+                // Tải file XSLT
+                xslt.Load(pathXSLT);
+
+                // Tạo đối tượng XmlReader để đọc dữ liệu XML
+                XmlReader xmlReader = XmlReader.Create(pathXML);
+
+                // Tạo đối tượng XmlWriter để ghi ra HTML
+                XmlWriterSettings settings = new XmlWriterSettings();
+                settings.Indent = true;
+                XmlWriter writer = XmlWriter.Create(pathHTML, settings);
+
+                // Thực hiện chuyển đổi XML sang HTML bằng XSLT
+                xslt.Transform(xmlReader, writer);
+
+                // Đóng writer
+                writer.Close();
+
+                // Mở file HTML trong trình duyệt
+                Process.Start(pathHTML);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Lỗi khi xuất dữ liệu: " + ex.Message);
+            }
+        }
+
+
+
+
+
+
+        private void btnxml_Click(object sender, EventArgs e)
+        {
+            chuyendoi();
+        }
+
+        private void btnxoa_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

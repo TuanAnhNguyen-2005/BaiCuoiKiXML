@@ -1,0 +1,59 @@
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="SanPham" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="SanPham">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaXe" type="xs:string" minOccurs="0" />
+                <xs:element name="TenXe" type="xs:string" minOccurs="0" />
+                <xs:element name="Gia" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+                <xs:element name="HinhAnh" type="xs:string" minOccurs="0" />
+                <xs:element name="MauSac" type="xs:string" minOccurs="0" />
+                <xs:element name="MaDanhMuc" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <SanPham>
+    <MaXe>XM001</MaXe>
+    <TenXe>Honda Vision</TenXe>
+    <Gia>36000000.00</Gia>
+    <SoLuong>19</SoLuong>
+    <HinhAnh>vision.jpg</HinhAnh>
+    <MauSac>Đỏ</MauSac>
+    <MaDanhMuc>DM001</MaDanhMuc>
+  </SanPham>
+  <SanPham>
+    <MaXe>XM002</MaXe>
+    <TenXe>Yamaha Sirius</TenXe>
+    <Gia>21000000.00</Gia>
+    <SoLuong>14</SoLuong>
+    <HinhAnh>sirius.jpg</HinhAnh>
+    <MauSac>Đen</MauSac>
+    <MaDanhMuc>DM002</MaDanhMuc>
+  </SanPham>
+  <SanPham>
+    <MaXe>XM003</MaXe>
+    <TenXe>Honda Winner X</TenXe>
+    <Gia>46000000.00</Gia>
+    <SoLuong>9</SoLuong>
+    <HinhAnh>winnerx.jpg</HinhAnh>
+    <MauSac>Xanh</MauSac>
+    <MaDanhMuc>DM003</MaDanhMuc>
+  </SanPham>
+  <SanPham>
+    <MaXe>XM004</MaXe>
+    <TenXe>Yamaha R3</TenXe>
+    <Gia>129000000.00</Gia>
+    <SoLuong>4</SoLuong>
+    <HinhAnh>r3.jpg</HinhAnh>
+    <MauSac>Xanh dương</MauSac>
+    <MaDanhMuc>DM004</MaDanhMuc>
+  </SanPham>
+</NewDataSet>

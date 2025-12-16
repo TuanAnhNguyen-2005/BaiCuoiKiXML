@@ -1,0 +1,57 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="TaiKhoan" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="TaiKhoan">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaTaiKhoan" type="xs:string" minOccurs="0" />
+                <xs:element name="TenDangNhap" type="xs:string" minOccurs="0" />
+                <xs:element name="MatKhau" type="xs:string" minOccurs="0" />
+                <xs:element name="MaVaiTro" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <TaiKhoan>
+    <MaTaiKhoan>TK001</MaTaiKhoan>
+    <TenDangNhap>chucuahang</TenDangNhap>
+    <MatKhau>123456</MatKhau>
+    <MaVaiTro>VT001</MaVaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <MaTaiKhoan>TK002</MaTaiKhoan>
+    <TenDangNhap>quanly</TenDangNhap>
+    <MatKhau>ql123</MatKhau>
+    <MaVaiTro>VT002</MaVaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <MaTaiKhoan>TK003</MaTaiKhoan>
+    <TenDangNhap>nhanvien</TenDangNhap>
+    <MatKhau>nv123</MatKhau>
+    <MaVaiTro>VT003</MaVaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <MaTaiKhoan>TK004</MaTaiKhoan>
+    <TenDangNhap>nhanvien2</TenDangNhap>
+    <MatKhau>nv123</MatKhau>
+    <MaVaiTro>VT003</MaVaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <MaTaiKhoan>TK005</MaTaiKhoan>
+    <TenDangNhap>tranhien</TenDangNhap>
+    <MatKhau>hien123</MatKhau>
+    <MaVaiTro>VT003</MaVaiTro>
+  </TaiKhoan>
+  <TaiKhoan>
+    <MaTaiKhoan>TK007</MaTaiKhoan>
+    <TenDangNhap>anhtuan</TenDangNhap>
+    <MatKhau>at123</MatKhau>
+    <MaVaiTro>VT003</MaVaiTro>
+  </TaiKhoan>
+</NewDataSet>

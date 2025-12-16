@@ -1,0 +1,101 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="HoaDon" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="HoaDon">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaHoaDon" type="xs:int" minOccurs="0" />
+                <xs:element name="NgayTaoHoaDon" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NgayXuatHoaDon" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="PhuongThucThanhToan" type="xs:string" minOccurs="0" />
+                <xs:element name="TrangThai" type="xs:string" minOccurs="0" />
+                <xs:element name="MaNhanVien" type="xs:string" minOccurs="0" />
+                <xs:element name="MaKhachHang" type="xs:string" minOccurs="0" />
+                <xs:element name="TongTien" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <HoaDon>
+    <MaHoaDon>1</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T15:36:50.957+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2025-12-13T15:36:50.98+07:00</NgayXuatHoaDon>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <MaNhanVien>NV003</MaNhanVien>
+    <MaKhachHang>KH001</MaKhachHang>
+    <TongTien>36000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>2</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T15:36:50.98+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2025-12-13T15:36:50.983+07:00</NgayXuatHoaDon>
+    <PhuongThucThanhToan>Chuyển khoản</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <MaNhanVien>NV003</MaNhanVien>
+    <MaKhachHang>KH002</MaKhachHang>
+    <TongTien>67000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>3</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T15:36:50.987+07:00</NgayTaoHoaDon>
+    <TrangThai>Chưa thanh toán</TrangThai>
+    <MaNhanVien>NV003</MaNhanVien>
+    <MaKhachHang>KH001</MaKhachHang>
+    <TongTien>129000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>4</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T15:40:07.49+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2025-12-13T15:40:12.37+07:00</NgayXuatHoaDon>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <MaNhanVien>NV001</MaNhanVien>
+    <MaKhachHang>KH000</MaKhachHang>
+    <TongTien>42000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>5</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T15:40:26.093+07:00</NgayTaoHoaDon>
+    <TrangThai>Chưa thanh toán</TrangThai>
+    <MaNhanVien>NV001</MaNhanVien>
+    <MaKhachHang>KH000</MaKhachHang>
+    <TongTien>42000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>6</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T15:40:40.067+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2025-12-13T15:42:32.743+07:00</NgayXuatHoaDon>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <MaNhanVien>NV001</MaNhanVien>
+    <MaKhachHang>KH000</MaKhachHang>
+    <TongTien>184000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>7</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T17:30:04.847+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2025-12-13T17:30:19.4+07:00</NgayXuatHoaDon>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <MaNhanVien>NV004</MaNhanVien>
+    <MaKhachHang>KH000</MaKhachHang>
+    <TongTien>36000000.00</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>8</MaHoaDon>
+    <NgayTaoHoaDon>2025-12-13T17:42:18.65+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2025-12-13T17:42:25.193+07:00</NgayXuatHoaDon>
+    <PhuongThucThanhToan>Tiền mặt</PhuongThucThanhToan>
+    <TrangThai>Đã thanh toán</TrangThai>
+    <MaNhanVien>NV004</MaNhanVien>
+    <MaKhachHang>KH000</MaKhachHang>
+    <TongTien>72000000.00</TongTien>
+  </HoaDon>
+</NewDataSet>

@@ -1,0 +1,68 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="HoaDon" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="HoaDon">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaHoaDon" type="xs:int" minOccurs="0" />
+                <xs:element name="NgayTaoHoaDon" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NgayXuatHoaDon" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="PhuongThucThanhToan" type="xs:string" minOccurs="0" />
+                <xs:element name="MaBan" type="xs:string" minOccurs="0" />
+                <xs:element name="MaNhanVien" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <HoaDon>
+    <MaHoaDon>1</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-02T18:07:29.497+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2024-12-02T18:11:37.573+07:00</NgayXuatHoaDon>
+    <MaBan>B1</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>2</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-02T18:07:33.663+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2024-12-02T18:12:12.2+07:00</NgayXuatHoaDon>
+    <MaBan>B2</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>3</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-02T18:08:08.34+07:00</NgayTaoHoaDon>
+    <MaBan>B5</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>4</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-02T18:10:11.677+07:00</NgayTaoHoaDon>
+    <MaBan>B3</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>5</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-14T19:08:11.97+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2024-12-14T19:08:26.433+07:00</NgayXuatHoaDon>
+    <MaBan>B2</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>6</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-14T20:17:19.147+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2024-12-14T20:17:31.713+07:00</NgayXuatHoaDon>
+    <MaBan>B2</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>7</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-15T13:09:14.17+07:00</NgayTaoHoaDon>
+    <NgayXuatHoaDon>2024-12-15T13:09:39.403+07:00</NgayXuatHoaDon>
+    <MaBan>B1</MaBan>
+  </HoaDon>
+  <HoaDon>
+    <MaHoaDon>8</MaHoaDon>
+    <NgayTaoHoaDon>2024-12-15T13:09:42.69+07:00</NgayTaoHoaDon>
+    <MaBan>B2</MaBan>
+  </HoaDon>
+</NewDataSet>
